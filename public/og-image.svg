@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" fill="none">
+  <rect width="1200" height="630" fill="#F8F2E8"/>
+  <circle cx="1025" cy="95" r="240" fill="#3F6565" fill-opacity="0.14"/>
+  <circle cx="120" cy="30" r="320" fill="#BE9A64" fill-opacity="0.2"/>
+  <rect x="56" y="56" width="1088" height="518" rx="36" fill="#FFFBF5" fill-opacity="0.85" stroke="#1E3A2E" stroke-opacity="0.15" stroke-width="2"/>
+  <text x="120" y="280" fill="#181614" font-family="Georgia, serif" font-size="98">Ticket to Paradise</text>
+  <text x="120" y="344" fill="#3F6565" font-family="Arial, sans-serif" font-size="34">путешествие, которое начинается с доверия</text>
+  <text x="120" y="438" fill="#181614" fill-opacity="0.72" font-family="Arial, sans-serif" font-size="30">4 дня / 3 ночи · индивидуальные даты · $3333 за двоих</text>
+</svg>
