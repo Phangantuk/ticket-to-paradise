@@ -19,11 +19,11 @@ const siteUrl = process.env.NEXT_PUBLIC_SITE_URL ?? "https://ticket-to-paradise.
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
   title: "Ticket to Paradise",
-  description: "путешествие, которое начинается с доверия",
+  description: "Путешествие, которое начинается с доверия",
   openGraph: {
     title: "Ticket to Paradise",
     description:
-      "4 дня и 3 ночи в уединенном месте с волшебной и спокойной атмосферой, спрятанном от лишнего шума и внимания.",
+      "4 дня и 3 ночи в уединённом месте с волшебной и спокойной атмосферой, спрятанном от лишнего шума и внимания.",
     url: siteUrl,
     siteName: "Ticket to Paradise",
     locale: "ru_RU",
@@ -40,7 +40,7 @@ export const metadata: Metadata = {
   twitter: {
     card: "summary_large_image",
     title: "Ticket to Paradise",
-    description: "путешествие, которое начинается с доверия",
+    description: "Путешествие, которое начинается с доверия",
     images: ["/og-image.svg"],
   },
   icons: {
